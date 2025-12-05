@@ -83,6 +83,7 @@ pub mod epd1in54c;
 pub mod epd2in13_v2;
 pub mod epd2in13b_v4;
 pub mod epd2in13bc;
+pub mod epd2in15b;
 pub mod epd2in66b;
 pub mod epd2in7;
 pub mod epd2in7_v2;
